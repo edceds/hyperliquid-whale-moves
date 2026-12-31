@@ -1,6 +1,6 @@
 # Hyperliquid whale moves (open data)
 
-Every big wallet move on Hyperliquid perps that [Kabal Whales](https://kabal.markets/hyperliquid) recorded: opens, adds, reduces, closes, flips and liquidations at or above a size threshold per coin. One CSV per UTC day in `data/`. 15 days so far (2026-12-15 to 2026-12-29), 21,807 moves. Updated daily.
+Every big wallet move on Hyperliquid perps that [Kabal Whales](https://kabal.markets/hyperliquid) recorded: opens, adds, reduces, closes, flips and liquidations at or above a size threshold per coin. One CSV per UTC day in `data/`. 16 days so far (2026-12-15 to 2026-12-30), 22,975 moves. Updated daily.
 
 Columns: `time_utc,wallet,coin,kind,side,move_usd,position_usd,entry,liq_price,leverage,pnl_usd,account_usd`
 
